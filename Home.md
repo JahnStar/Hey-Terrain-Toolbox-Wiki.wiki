@@ -6,6 +6,7 @@ Here is the table of the tools:
 
 | Tool | Description |
 | --- | --- |
+| Utility Tab | --- |
 | [Backupper](https://github.com/JahnStar/Hey-Terrain-Toolbox-Wiki/wiki/1.-Utility-Tab#backupper-tool) | Backups or restores the properties of a Terrain. |
 | [Resizer](https://github.com/JahnStar/Hey-Terrain-Toolbox-Wiki/wiki/1.-Utility-Tab#resizer-tool) | Changes the heightmap resolution or height of a Terrain without resizing the Terrain. |
 | [Scanner](https://github.com/JahnStar/Hey-Terrain-Toolbox-Wiki/wiki/2.-Conversion-Tab#scanner-tool) | Creates a heightmap of a Terrain or other objects in the scene. |
