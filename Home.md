@@ -16,3 +16,8 @@ Here is the table of the tools:
 | Object Swapper | Swaps hundreds of objects in the scene or on the Terrain Tree Instances. |
 | Merger | Merges two or more Terrains. |
 | Splitter | Splits a Terrain into two or more Terrains. |
+
+### Download
+
+The Hey Terrain Toolbox is available on the Unity Asset Store: 
+[Click for add to your unity assets](https://assetstore.unity.com/publishers/50775)
