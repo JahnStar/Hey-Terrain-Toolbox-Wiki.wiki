@@ -2,7 +2,7 @@
 
 <div align="center">
     <br>
-    <img src="Cover.png" width="50%">
+    <img src="https://github.com/JahnStar/Hey-Terrain-Toolbox-Wiki/blob/master/Cover.png?raw=true" width="50%">
     <br><br>
 </div>
 
