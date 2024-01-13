@@ -2,7 +2,9 @@
 
 <div align="center">
     <br>
+<a href="https://github.com/JahnStar/Hey-Terrain-Toolbox-Wiki/blob/master/Cover.png" target="_blank">
     <img src="https://github.com/JahnStar/Hey-Terrain-Toolbox-Wiki/blob/master/Cover.png?raw=true" width="50%">
+</a>
     <br><br>
 </div>
 
